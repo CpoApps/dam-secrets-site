@@ -1,0 +1,14 @@
+name: Privacy question
+description: Ask about privacy or available data controls.
+title: "Privacy: "
+body:
+  - type: markdown
+    attributes:
+      value: "This tracker is public. Start with a general description. Do not post sensitive personal information, passwords, Apple Account details, Game Center identifiers, or payment information."
+  - type: textarea
+    id: request
+    attributes:
+      label: General description of your request
+      description: Explain what help you need without private information.
+    validations:
+      required: true

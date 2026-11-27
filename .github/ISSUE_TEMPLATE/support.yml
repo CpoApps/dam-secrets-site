@@ -1,0 +1,34 @@
+name: Game support
+description: Report a problem with Dam Secrets or Whisker Secrets.
+title: "Game support: "
+body:
+  - type: markdown
+    attributes:
+      value: "This tracker is public. Do not post passwords, Apple Account details, Game Center identifiers, invite links, or private screenshots. TestFlight testers may also use Send Beta Feedback in TestFlight."
+  - type: input
+    id: device
+    attributes:
+      label: Device and operating system
+      placeholder: "For example: iPad Pro, iPadOS 27.2"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version and build
+      placeholder: "For example: 0.1.0 (1)"
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Where did it happen?
+      options:
+        - Local game against computers
+        - Game Center online game
+        - Lobby, settings, or other
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Include the edition, language, steps, expected result, and actual result without personal information.
+    validations:
+      required: true
